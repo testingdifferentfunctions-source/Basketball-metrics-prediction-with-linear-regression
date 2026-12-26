@@ -11,7 +11,7 @@ To test the code, I created the lists test_data and stats_data, where test_data 
 - SRS - is a club rating, which is calculated as average point difference + strength of the other rivals
 
 ## Prediction for 2P based on 3P
-The data for 3P (test_data) and 2P (stats_data):
+The data for 3P (test_data) and 2P (stats_data):\
 <img width="467" height="348" alt="image" src="https://github.com/user-attachments/assets/e34a0c07-f55d-40fa-b30e-06485e1225e4" />
 
 Prediction for 2P based on 3P:\
@@ -19,7 +19,7 @@ Prediction for 2P based on 3P:\
 <img width="533" height="613" alt="Figure_2" src="https://github.com/user-attachments/assets/5112fbd5-8857-429c-8d7f-0b03773f21fe" />
 
 ## Prediction for 3P based on 2P
-The data for 2-Point Field Goals (test_data) and 3-Point Field Goals (stats_data):
+The data for 2-Point Field Goals (test_data) and 3-Point Field Goals (stats_data):\
 <img width="468" height="352" alt="image" src="https://github.com/user-attachments/assets/824c3c6c-ecc4-4958-b836-555e75858a35" />
 
 Prediction for 3P based on 2P:\
